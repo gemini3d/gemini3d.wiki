@@ -17,7 +17,9 @@ meson test -C build --list
 ```
 
 TODO: make test names more closely match between Meson and CMake.
-7917f2dac 
+
+## 7917f2dac 2020-01-15
+
 ```   
   Test  #1: Gemini2d_fang-NP5
   Test  #2: Compare2d_fang_python
