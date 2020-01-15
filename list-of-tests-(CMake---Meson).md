@@ -1,8 +1,22 @@
 To list all tests, from the build directory:
+To ensure tests are comparable, use the same configuration
 
-* CMake: `ctest -N`
-* Meson: `meson test --list`
+## CMake
 
+```sh
+cmake -B build -Dhdf5=true
+cmake --build build -j
+cd build
+ctest -N
+```
+
+## Meson
+```sh
+meson build -Dhdf5=enabled
+meson test -C build --list
+```
+
+TODO: make test names more closely match between Meson and CMake.
 7917f2dac 
 ```   
   Test  #1: Gemini2d_fang-NP5
@@ -17,19 +31,33 @@ To list all tests, from the build directory:
   Test #10: Gemini3d_glow-NP5
   Test #11: Compare3d_glow_python
   Test #12: Compare3d_glow_octave
-  Test #13: MPIbasic
-  Test #14: ScalapackBasic
-  Test #15: MUMPSbasic
-  Test #16: FangIonize
-  Test #17: Interp1d
-  Test #18: diffusion1D
-  Test #19: OctaveDiffusion1D
-  Test #20: PythonDiffusion1D
-  Test #21: DateFormats
-  Test #22: DateRollover
-  Test #23: SolarZenithAngle
+  Test #13: Minimal
+  Test #14: ErrorCheck
+  Test #15: h5fortran_module
+  Test #16: deflate
+  Test #17: ShapeCheck
+  Test #18: MPIbasic
+  Test #19: ScalapackBasic
+  Test #20: MUMPSbasic
+  Test #21: FangIonize
+  Test #22: Interp1d
+  Test #23: Interp2d
+  Test #24: Interp3d
+  Test #25: Interp2Python
+  Test #26: Interp3Python
+  Test #27: Interp2Octave
+  Test #28: Interp3Octave
+  Test #29: diffusion1D
+  Test #30: OctaveDiffusion1D
+  Test #31: PythonDiffusion1D
+  Test #32: potential2d
+  Test #33: Potential2d_octave
+  Test #34: Potential2d_python
+  Test #35: DateFormats
+  Test #36: DateRollover
+  Test #37: SolarZenithAngle
 
-Total Tests: 23
+Total Tests: 37
 ```
 
 ```
