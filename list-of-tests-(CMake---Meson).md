@@ -65,4 +65,6 @@ GEMINI:unit / Interp3d_python
 GEMINI:unit / Interp3d_octave
 GEMINI:unit / potential2d_octave
 GEMINI:unit / potential2d_python
+
+32 tests
 ```
