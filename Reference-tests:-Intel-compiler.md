@@ -1,5 +1,7 @@
 Test run on Windows Subsystem for Linux using Ubuntu 18.04, March 5, 2020.
 
+master bc164bb
+
 ```
 $ cmake -B buildi
 
