@@ -1,7 +1,7 @@
 Test run on Windows Subsystem for Linux using Ubuntu 18.04, March 5, 2020.
 master bc164bb
 
-
+```
 $ cmake -B build
 
 -- The C compiler identification is GNU 7.4.0
@@ -170,6 +170,7 @@ The following tests did not run:
           8 - gemini:compare:2d_glow:matlab (Disabled)
          12 - gemini:compare:3d_fang:matlab (Disabled)
          16 - gemini:compare:3d_glow:matlab (Disabled)
+```
 
 ---
 
