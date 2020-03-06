@@ -116,21 +116,17 @@ Test project /code/gemini/buildi
       Start 21: unit:interp1
 21/36 Test #21: unit:interp1 .....................   Passed    0.02 sec
       Start 22: unit:interp2
-22/36 Test #22: unit:interp2 .....................***Failed    0.03 sec
+22/36 Test #22: unit:interp2 .....................   Passed    0.05 sec
       Start 23: unit:interp3
-23/36 Test #23: unit:interp3 .....................***Failed    0.02 sec
+23/36 Test #23: unit:interp3 .....................   Passed    1.43 sec
       Start 24: unit:interp2:python
-Failed test dependencies: unit:interp2
-24/36 Test #24: unit:interp2:python ..............***Not Run   0.00 sec
+24/36 Test #24: unit:interp2:python ..............   Passed    0.26 sec
       Start 25: unit:interp3:python
-Failed test dependencies: unit:interp3
-25/36 Test #25: unit:interp3:python ..............***Not Run   0.00 sec
+25/36 Test #25: unit:interp3:python ..............   Passed    0.40 sec
       Start 26: unit:interp2:octave
-Failed test dependencies: unit:interp2
-26/36 Test #26: unit:interp2:octave ..............***Not Run   0.00 sec
+26/36 Test #26: unit:interp2:octave ..............   Passed    0.16 sec sec
       Start 27: unit:interp3:octave
-Failed test dependencies: unit:interp3
-27/36 Test #27: unit:interp3:octave ..............***Not Run   0.00 sec
+27/36 Test #27: unit:interp3:octave ..............   Passed    0.32 sec
       Start 28: unit:diffusion1
 28/36 Test #28: unit:diffusion1 ..................   Passed    0.08 sec
       Start 29: unit:diffusion1:octave
@@ -150,22 +146,7 @@ Failed test dependencies: unit:interp3
       Start 36: unit:SolarZenithAngle
 36/36 Test #36: unit:SolarZenithAngle ............   Passed    0.01 sec
 
-81% tests passed, 6 tests failed out of 32
+100% tests passed, 0 tests failed out of 20
 
 Total Test time (real) = 115.44 sec
-
-The following tests did not run:
-          4 - gemini:compare:2d_fang:matlab (Disabled)
-          8 - gemini:compare:2d_glow:matlab (Disabled)
-         12 - gemini:compare:3d_fang:matlab (Disabled)
-         16 - gemini:compare:3d_glow:matlab (Disabled)
-
-The following tests FAILED:
-         22 - unit:interp2 (Failed)
-         23 - unit:interp3 (Failed)
-         24 - unit:interp2:python (Not Run)
-         25 - unit:interp3:python (Not Run)
-         26 - unit:interp2:octave (Not Run)
-         27 - unit:interp3:octave (Not Run)
-Errors while running CTest
 ```
