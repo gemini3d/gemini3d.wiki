@@ -1,6 +1,83 @@
 MS-MPI 10.0, GCC 9.2.0
 
 ```
+> cmake -B buildf
+-- Building for: Ninja
+-- The C compiler identification is GNU 9.2.0
+-- The Fortran compiler identification is GNU 9.2.0
+-- Check for working C compiler: C:/msys64/mingw64/bin/gcc.exe
+-- Check for working C compiler: C:/msys64/mingw64/bin/gcc.exe -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working Fortran compiler: C:/msys64/mingw64/bin/gfortran.exe
+-- Check for working Fortran compiler: C:/msys64/mingw64/bin/gfortran.exe  -- works
+-- Detecting Fortran compiler ABI info
+-- Detecting Fortran compiler ABI info - done
+-- Checking whether C:/msys64/mingw64/bin/gfortran.exe supports Fortran 90
+-- Checking whether C:/msys64/mingw64/bin/gfortran.exe supports Fortran 90 -- yes
+-- Found MPI_Fortran: C:/msys64/mingw64/lib/libmsmpi.a (found version "2.0")
+-- Found MPI: TRUE (found version "2.0") found components: Fortran
+-- Found HDF5: hdf5::hdf5_fortran-static (found version "1.10.5") found components: Fortran HL
+-- Found SZIP: C:/msys64/mingw64/lib/libszip.dll.a
+-- Found ZLIB: C:/msys64/mingw64/lib/libz.dll.a (found version "1.2.11")
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- HDF5 include: C:/msys64/mingw64/include;C:/msys64/mingw64/include/static
+-- HDF5 library: hdf5::hdf5_hl_fortran-static;hdf5::hdf5_fortran-static;hdf5::hdf5_fortran-static;SZIP::SZIP;ZLIB::ZLIB;Threads::Threads
+-- Performing Test HDF5OK
+-- Performing Test HDF5OK - Success
+-- Found PkgConfig: C:/msys64/mingw64/bin/pkg-config.exe (found version "0.29.2")
+-- Checking for module 'lapack-netlib'
+--   No package 'lapack-netlib' found
+-- Checking for module 'lapack'
+--   Found lapack, version 3.8.0
+-- Checking for module 'blas-netlib'
+--   No package 'blas-netlib' found
+-- Checking for module 'blas'
+--   Found blas, version 3.8.0
+-- Found LAPACK: C:/msys64/mingw64/lib/liblapack.dll.a;C:/msys64/mingw64/lib/libblas.dll.a  found components: Netlib
+-- Performing Test LAPACK_Compiles_OK
+-- Performing Test LAPACK_Compiles_OK - Success
+-- Could NOT find BLACS (missing: BLACS_LIBRARY OpenMPI)
+-- Checking for module 'scalapack-openmpi'
+--   No package 'scalapack-openmpi' found
+-- Could NOT find SCALAPACK (missing: SCALAPACK_LIBRARY)
+-- AUTOBUILD: SCALAPACK
+-- Found MPI_C: C:/msys64/mingw64/lib/libmsmpi.a (found version "2.0")
+-- Found MPI: TRUE (found version "2.0") found components: C Fortran
+-- Checking for module 'lapack-netlib'
+--   No package 'lapack-netlib' found
+-- Checking for module 'lapack'
+--   Found lapack, version 3.8.0
+-- Checking for module 'blas-netlib'
+--   No package 'blas-netlib' found
+-- Checking for module 'blas'
+--   Found blas, version 3.8.0
+-- Could NOT find MUMPS (missing: MUMPS_LIBRARY MUMPS_INCLUDE_DIR d)
+-- Checking for module 'lapack-netlib'
+--   No package 'lapack-netlib' found
+-- Checking for module 'lapack'
+--   Found lapack, version 3.8.0
+-- Checking for module 'blas-netlib'
+--   No package 'blas-netlib' found
+-- Checking for module 'blas'
+--   Found blas, version 3.8.0
+-- Found MPI: TRUE (found version "2.0") found components: Fortran C
+-- AUTOBUILD: MUMPS
+-- Found Python3: C:/Miniconda3/python.exe (found version "3.7.6") found components: Interpreter
+-- PyGemini: code\gemini\gemini3d\__init__.py
+-- Found GNU Octave C:/Octave/Octave-5.2.0/mingw64/bin/octave-cli.exe
+-- 64-bit MUMPS interface
+-- Configuring done
+-- Generating done
+```
+
+```
 1/33 Test  #1: gemini:2d_fang ...................   Passed    5.71 sec
       Start  2: gemini:compare:2d_fang:python
  2/33 Test  #2: gemini:compare:2d_fang:python ....   Passed    0.53 sec
