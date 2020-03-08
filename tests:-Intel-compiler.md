@@ -38,7 +38,7 @@ $ cmake -B buildi
 -- Performing Test HDF5OK
 -- Performing Test HDF5OK - Success
 -- Found Python3: /miniconda3/bin/python3.7 (found version "3.7.6") found components: Interpreter
--- PyGemini: /mnt/c/users/micha/code/gemini/gemini/__init__.py
+-- PyGemini: code/gemini/gemini/__init__.py
 -- Found GNU Octave /usr/bin/octave-cli
 -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.1")
 -- Checking for module 'mkl-static-lp64-seq'
