@@ -1,3 +1,4 @@
+```
 1/33 Test  #1: gemini:2d_fang ...................   Passed    5.71 sec
       Start  2: gemini:compare:2d_fang:python
  2/33 Test  #2: gemini:compare:2d_fang:python ....   Passed    0.53 sec
@@ -67,3 +68,4 @@
 100% tests passed, 0 tests failed out of 29
 
 Total Test time (real) = 135.60 sec
+```
