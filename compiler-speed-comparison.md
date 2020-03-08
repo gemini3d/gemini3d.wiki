@@ -5,8 +5,13 @@ Laptop using:
 * Windows subsystem for Linux Ubuntu 18.04
 * Windows 10 1903
 * build in "Release" CMake mode.
-* HDF5 1.10.4 (Linux) 1.10.6 (windows)
 * h5fortran 2.7.1
+
+HDF5:
+
+* Intel Windows: 1.10.6
+* Windows MSYS2: 1.10.5
+* Linux: 1.10.4
 
 Time in seconds wallclock (not per node)
 
