@@ -6,6 +6,8 @@ Laptop using:
 * Windows 10 1903
 * build in "Release" CMake mode.
 * h5fortran 2.7.1
+* MUMPS 5.2.1
+* Scalapack 2.1
 
 HDF5:
 
