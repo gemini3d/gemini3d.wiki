@@ -1,3 +1,5 @@
+MS-MPI 10.0, GCC 9.2.0
+
 ```
 1/33 Test  #1: gemini:2d_fang ...................   Passed    5.71 sec
       Start  2: gemini:compare:2d_fang:python
