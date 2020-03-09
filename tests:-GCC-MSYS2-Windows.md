@@ -1,4 +1,6 @@
 MS-MPI 10.0, GCC 9.2.0
+These results were with `-march=native` but now Gemini defaults to `-mtune=native` to be better CPU arch-agnostic.
+The runtime was approximately the same with either flag.
 
 ```
 > cmake -B buildf
